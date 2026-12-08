@@ -178,3 +178,12 @@ main section p { font-style: normal; }
 .footer a.footer-logo .fl-1, .footer a.footer-logo .fl-2, .footer a.footer-logo .fl-3 { display: block; }
 .footer a.footer-logo { gap: 10px; }
 .footer a.footer-logo img { width: 92px; height: 92px; margin: -14px 0; }
+
+/* Mobile footer: stack columns on phones (all pages) */
+@media (max-width: 860px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px 24px; padding: 0 24px; }
+  .footer-grid > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
